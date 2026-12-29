@@ -1,0 +1,30 @@
+body {
+  background-image: url('bg2.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+h2 {
+text-align:center;
+font-family:monsteruk;	
+}
+p {
+text-align:center;
+font-family:Hotcake;	
+}
+@font-face {
+  font-family:monsteruk; /*custom font 1*/
+  src: url(monsteruk.ttf);
+}
+@font-face {
+  font-family:Hotcake; /*custom font 2*/
+  src: url(Hotcake.otf);
+}
+.skills {
+margin-top:50px;
+}
+.table {
+font-family:Hotcake;
+}
+.card {
+background-color:#E38D39;	
+}
