@@ -1,0 +1,58 @@
+body {
+  background-image: url('background.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+@font-face {
+  font-family: MetroPunchShadow;
+  src: url(MetroPunchShadow.ttf);
+}
+
+@font-face {
+  font-family: monsteruk;
+  src: url(monsteruk.ttf);
+}
+
+@font-face {
+  font-family: Hotcake;
+  src: url(Hotcake.otf);
+}
+
+h1 {
+  color: #D46722;
+  font-family: MetroPunchShadow;
+  font-size: 35px;
+}
+
+h4 {
+  font-family: monsteruk;
+}
+
+p {
+  font-family: Hotcake;
+}
+
+.card {
+  padding: 40px;
+  background-color: #DB8B4F;
+  /* no float, no margin-right, no negative margins — Bootstrap handles position */
+}
+
+.card-img-top {
+  height: 200px;
+  width: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.hover-card {
+  transition: transform 0.2s ease;
+}
+
+.hover-card:hover {
+  transform: scale(1.05);
+}
+.container-fluid {
+background-color:#E59A40;
+}
